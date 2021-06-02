@@ -24,11 +24,12 @@
     "message": "FAQ 조회 성공",
     "data": [
         {
-            "faq_id": 1,
             "category": "성분정보",
-            "title": "정보 출처는 어디인가요?",
-            "content": "text",
-            "regiDate": "2021-06-02 11:00:07"
+            "title": "정보 출처는 어디인가요?"
+        },
+        {
+            "category": "성분정보",
+            "title": "기능성 성분이 무엇인가요?"
         }
     ]
 }
