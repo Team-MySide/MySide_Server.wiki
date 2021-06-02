@@ -17,23 +17,23 @@
 #### FAQ 조회 성공
 
 ```json
-
 {
     "status": 200,
     "success": true,
     "message": "FAQ 조회 성공",
     "data": [
         {
+            "faq_id": 1,
             "category": "성분정보",
             "title": "정보 출처는 어디인가요?"
         },
         {
+            "faq_id": 2,
             "category": "성분정보",
             "title": "기능성 성분이 무엇인가요?"
         }
     ]
 }
-    
 ```
 ####FAQ가 존재하지 않을 때
 
