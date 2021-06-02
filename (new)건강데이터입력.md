@@ -48,7 +48,7 @@ token: access-token // 로그인 시 받은 token을 넣어주세요..
 
 {
     "status": 200,
-    "success": true,
+    "success": false,
     "message": "회원 건강 정보가 존재합니다."
 }
 ```
