@@ -41,17 +41,7 @@ token: access-token // 로그인 시 받은 token을 넣어주세요..
 {
     "status": 200,
     "success": true,
-    "message": "회원 건강 정보 수정 성공",
-    "data": {
-        "fieldCount": 0,
-        "affectedRows": 1,
-        "insertId": 0,
-        "serverStatus": 2,
-        "warningCount": 0,
-        "message": "(Rows matched: 1  Changed: 0  Warnings: 0",
-        "protocol41": true,
-        "changedRows": 0
-    }
+    "message": "회원 건강 정보 수정 성공"
 }
 ```
 
