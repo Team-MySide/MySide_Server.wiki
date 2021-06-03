@@ -56,7 +56,7 @@ token: access-token // 로그인 시 받은 token을 넣어주세요..
 ```json
 {
     "status": 600,
-    "success": true,
+    "success": false,
     "message": "DB 오류"
 }
 ```
