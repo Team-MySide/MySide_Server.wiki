@@ -55,8 +55,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "FAQ가 존재하지 않습니다.",
-    "data": 0
+    "message": "FAQ가 존재하지 않습니다."
 }
 ```
 
