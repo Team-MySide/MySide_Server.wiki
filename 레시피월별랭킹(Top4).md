@@ -1,7 +1,7 @@
 # 레시피 유형
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET | receipe/month/top | 레시피 월별 랭킹 top4 |
+| GET | recipe/month/top | 레시피 월별 랭킹 top4 |
 
 ### 요청 헤더
 
